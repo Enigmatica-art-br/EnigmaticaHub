@@ -112,6 +112,55 @@
       "createdAt": "2026-11-21T10:37:41.841Z",
       "updatedAt": "2026-11-21T11:32:33.551Z",
       "revision": "10bee7bd-8c4d-4ffd-b35e-e0e4860547ee"
+    },
+    {
+      "id": "devlog-mxgimypr-3e1c7f",
+      "type": "news",
+      "status": "published",
+      "publishedAt": "2026-12-09T19:27:00.000Z",
+      "showInBanner": true,
+      "hideBannerContent": false,
+      "isRelevant": true,
+      "banner": "assets/devlogs/e77d7b528fdcf5c1dcc4e6546615813a.png",
+      "cover": "assets/devlogs/7a356dfbcaa8991374e90de629c642b8.png",
+      "bannerLink": "https://store.steampowered.com/app/5361160/Case_27_Noema/",
+      "translations": {
+        "pt": {
+          "title": "#3 | Case 27: Noema foi adiado",
+          "summary": "O lançamento de Case 27: Noema foi adiado para o segundo trimestre de 2027. No entanto, uma demonstração gratuita chegará ao Steam em janeiro.",
+          "blocks": [
+            {
+              "type": "richtext",
+              "html": "<p>Case 27: Noema foi adiado. O lançamento, previsto para janeiro de 2027, passa para o segundo trimestre de 2027.</p><p></p><p>O jogo cresceu ao longo do desenvolvimento, e lançá-lo em janeiro significaria entregar menos do que ele pode ser. Prefiro usar esse tempo para terminar e polir o jogo como ele precisa ser feito.</p><p>Janeiro, porém, não ficará vazio. Nesse mês, Case 27: Noema receberá uma demo gratuita na Steam. A data exata será anunciada em breve.</p><p></p><p>Para ser avisado quando a demo sair e quando o jogo for lançado, adicione Case 27: Noema à sua lista de desejos na Steam.<br></p><p><a href=\"https://store.steampowered.com/app/5361160/Case_27_Noema/\" target=\"_blank\" rel=\"noopener noreferrer\">https://store.steampowered.com/app/5361160/Case_27_Noema/</a></p><p></p>"
+            },
+            {
+              "type": "image",
+              "mediaKey": "672403c0-62d6-4f3e-a3f7-2b1fe00cb06f",
+              "src": "assets/devlogs/50a3830457e9f0132ecd23f0d34289d8.png",
+              "alt": ""
+            }
+          ]
+        },
+        "en": {
+          "title": "#3 | Case 27: Noema has been delayed",
+          "summary": "The release of Case 27: Noema has been postponed to the second quarter of 2027. However, a free demo will arrive on Steam in January.",
+          "blocks": [
+            {
+              "type": "richtext",
+              "html": "<p>Case 27: Noema has been delayed. The release, planned for January 2027, moves to the second quarter of 2027.</p><p>The game has grown throughout development, and releasing it in January would mean delivering less than it can be. I'd rather use this time to finish and polish the game the way it needs to be made.</p><p>January won't be empty, though. That month, Case 27: Noema will get a free demo on Steam, in English and Portuguese. The exact date will be announced soon.</p><p>To be notified when the demo comes out and when the game launches, add Case 27: Noema to your Steam wishlist.<br><a href=\"https://store.steampowered.com/app/5361160/Case_27_Noema/\" target=\"_blank\" rel=\"noopener noreferrer\">https://store.steampowered.com/app/5361160/Case_27_Noema/</a></p>"
+            },
+            {
+              "type": "image",
+              "mediaKey": "672403c0-62d6-4f3e-a3f7-2b1fe00cb06f",
+              "src": "assets/devlogs/50a3830457e9f0132ecd23f0d34289d8.png",
+              "alt": ""
+            }
+          ]
+        }
+      },
+      "createdAt": "2026-12-09T20:37:02.717Z",
+      "updatedAt": "2026-12-09T20:37:02.717Z",
+      "revision": "d728a7d2-82ca-4393-bbaf-047b0db4040e"
     }
   ]
 }
