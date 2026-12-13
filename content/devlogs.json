@@ -24,7 +24,7 @@
             },
             {
               "type": "richtext",
-              "html": "<p><b>Enigmática Guy</b> é um novo canal voltado à publicação de conteúdos complementares relacionados à Enigmática e aos seus jogos. Entre suas publicações estarão reações de criadores de conteúdo, destaques de transmissões ao vivo e outros vídeos relacionados aos projetos do estúdio.</p><p>A proposta é facilitar o acesso a materiais que originalmente fazem parte de vídeos ou transmissões mais extensas, reunindo registros da recepção dos jogos pela comunidade ao longo de seu desenvolvimento.</p><p>O canal principal da <b>Enigmática</b> continuará dedicado aos trailers, anúncios e demais materiais oficiais de apresentação dos jogos.</p><p>Embora as primeiras publicações estejam relacionadas a <i>Case 27: Noema</i>, o <b>Enigmática Gu</b>y também acompanhará os futuros projetos do estúdio.</p><p></p>"
+              "html": "<p><b>Enigmática Guy</b> é um novo canal voltado à publicação de conteúdos complementares relacionados à Enigmática e aos seus jogos. Entre suas publicações estarão reações de criadores de conteúdo, destaques de transmissões ao vivo e outros vídeos relacionados aos projetos do estúdio.</p><p>A proposta é facilitar o acesso a materiais que originalmente fazem parte de vídeos ou transmissões mais extensas, reunindo registros da recepção dos jogos pela comunidade ao longo de seu desenvolvimento.</p><p>O canal principal da <b>Enigmática</b> continuará dedicado aos trailers, anúncios e demais materiais oficiais de apresentação dos jogos.</p><p>Embora as primeiras publicações estejam relacionadas a <i>Case 27: Noema</i>, o <b>Enigmática Guy</b> também acompanhará os futuros projetos do estúdio.</p><p></p>"
             },
             {
               "type": "video",
@@ -36,7 +36,7 @@
         },
         "en": {
           "title": "#1 | Discover Enigmática’s new channel",
-          "summary": "Enigmática expands its YouTube presence with a channel dedicated to creator reactions, livestream highlights, and other game-related content.",
+          "summary": "Enigmática expands its YouTube presence with a channel dedicated to creator reactions, livestream highlights, and other content about the studio’s games.",
           "blocks": [
             {
               "type": "youtube-channel",
@@ -47,13 +47,13 @@
             },
             {
               "type": "richtext",
-              "html": "<p><b>Enigmática Guy</b> is a new channel dedicated to supplementary content related to Enigmática and its games. It will feature content creator reactions, livestream highlights, and other videos related to the studio's projects.&nbsp;</p><p></p><p></p><p>The purpose of the channel is to make material originally featured in longer videos or broadcasts more accessible, documenting the community's reception of the games throughout their development.</p><p>Enigmática's main channel will remain dedicated to trailers, announcements, and other official promotional material.</p><p>Although its initial publications will focus on <i>Case 27: Noema</i>, <b>Enigmática Guy</b> will also cover the studio's future projects.</p><p></p><p></p>"
+              "html": "<p><b>Enigmática Guy</b> is a new channel dedicated to supplementary content related to Enigmática and its games. It will feature content creator reactions, livestream highlights, and other videos related to the studio's projects.&nbsp;</p><p></p><p></p><p>The channel aims to make material from longer videos and broadcasts easier to access and to document how the community responds to the games throughout development.</p><p>Enigmática's main channel will remain dedicated to trailers, announcements, and other official material introducing the studio’s games.</p><p>Although its initial publications will focus on <i>Case 27: Noema</i>, <b>Enigmática Guy</b> will also cover the studio's future projects.</p><p></p><p></p>"
             },
             {
               "type": "video",
               "mediaKey": "e6aaec81-d662-4ad8-97f1-70b7192d46e1",
               "src": "https://www.youtube.com/watch?v=DP8mxjG08yw&t=7s",
-              "alt": "An example of this format is Brazilian streamer Grifo's reaction to the Case 27: Noema trailer, available on the new channel."
+              "alt": "The new channel features an example of this format: Brazilian streamer Grifo’s reaction to the Case 27: Noema trailer."
             }
           ]
         }
@@ -78,17 +78,17 @@
       "translations": {
         "pt": {
           "title": "#3 | Case 27: Noema foi adiado",
-          "summary": "O lançamento de Case 27: Noema foi adiado para o segundo trimestre de 2027. No entanto, uma demonstração gratuita chegará ao Steam em janeiro.",
+          "summary": "O lançamento de Case 27: Noema foi adiado para o segundo trimestre de 2027. No entanto, uma demonstração gratuita chegará à Steam em janeiro.",
           "blocks": [
             {
               "type": "richtext",
-              "html": "<p>Case 27: Noema foi adiado. O lançamento, previsto para janeiro de 2027, passa para o segundo trimestre de 2027.</p><p></p><p>O jogo cresceu ao longo do desenvolvimento, e lançá-lo em janeiro significaria entregar menos do que ele pode ser. Prefiro usar esse tempo para terminar e polir o jogo como ele precisa ser feito.</p><p>Janeiro, porém, não ficará vazio. Nesse mês, Case 27: Noema receberá uma demo gratuita na Steam. A data exata será anunciada em breve.</p><p></p><p>Para ser avisado quando a demo sair e quando o jogo for lançado, adicione Case 27: Noema à sua lista de desejos na Steam.<br></p><p><a href=\"https://store.steampowered.com/app/5361160/Case_27_Noema/\" target=\"_blank\" rel=\"noopener noreferrer\">https://store.steampowered.com/app/5361160/Case_27_Noema/</a></p><p></p>"
+              "html": "<p>Case 27: Noema foi adiado. O lançamento, previsto para janeiro de 2027, passa para o segundo trimestre de 2027.</p><p></p><p>O jogo cresceu ao longo do desenvolvimento, e lançá-lo em janeiro significaria entregar menos do que ele pode ser. Prefiro usar esse tempo para terminar e polir o jogo como ele precisa ser feito.</p><p>Janeiro, porém, não ficará vazio. Nesse mês, Case 27: Noema receberá uma demo gratuita na Steam, disponível em inglês e português. A data exata será anunciada em breve.</p><p></p><p>Para ser avisado quando a demo sair e quando o jogo for lançado, adicione Case 27: Noema à sua lista de desejos na Steam.<br></p><p><a href=\"https://store.steampowered.com/app/5361160/Case_27_Noema/\" target=\"_blank\" rel=\"noopener noreferrer\">https://store.steampowered.com/app/5361160/Case_27_Noema/</a></p><p></p>"
             },
             {
               "type": "image",
               "mediaKey": "672403c0-62d6-4f3e-a3f7-2b1fe00cb06f",
               "src": "assets/devlogs/50a3830457e9f0132ecd23f0d34289d8.png",
-              "alt": ""
+              "alt": "Montagem com o título Case 27: Noema, fotos da ilha e fios vermelhos ligando tachinhas."
             }
           ]
         },
@@ -98,13 +98,13 @@
           "blocks": [
             {
               "type": "richtext",
-              "html": "<p>Case 27: Noema has been delayed. The release, planned for January 2027, moves to the second quarter of 2027.</p><p>The game has grown throughout development, and releasing it in January would mean delivering less than it can be. I'd rather use this time to finish and polish the game the way it needs to be made.</p><p>January won't be empty, though. That month, Case 27: Noema will get a free demo on Steam, in English and Portuguese. The exact date will be announced soon.</p><p>To be notified when the demo comes out and when the game launches, add Case 27: Noema to your Steam wishlist.<br><a href=\"https://store.steampowered.com/app/5361160/Case_27_Noema/\" target=\"_blank\" rel=\"noopener noreferrer\">https://store.steampowered.com/app/5361160/Case_27_Noema/</a></p>"
+              "html": "<p>Case 27: Noema has been delayed. The release, planned for January 2027, moves to the second quarter of 2027.</p><p>The game has grown during development. Releasing it in January would mean shipping a game that falls short of its potential. I'd rather take the time to finish the game and give it the polish it needs.</p><p>January won't be empty, though. That month, Case 27: Noema will get a free demo on Steam, in English and Portuguese. The exact date will be announced soon.</p><p>To be notified when the demo comes out and when the game launches, add Case 27: Noema to your Steam wishlist.<br><a href=\"https://store.steampowered.com/app/5361160/Case_27_Noema/\" target=\"_blank\" rel=\"noopener noreferrer\">https://store.steampowered.com/app/5361160/Case_27_Noema/</a></p>"
             },
             {
               "type": "image",
               "mediaKey": "672403c0-62d6-4f3e-a3f7-2b1fe00cb06f",
               "src": "assets/devlogs/50a3830457e9f0132ecd23f0d34289d8.png",
-              "alt": ""
+              "alt": "A collage with the Case 27: Noema title, photos of the island and red threads strung between pins."
             }
           ]
         }
@@ -127,33 +127,33 @@
       "translations": {
         "pt": {
           "title": "#2 | Uma casa na árvore rosa",
-          "summary": "Uma nova construção integra a paisagem da ilha, acompanhada de mudanças na vegetação e de melhorias na ambientação do mapa.",
+          "summary": "A ilha ganhou uma árvore de copa rosa e uma casa construída ao redor do tronco. A vegetação mudou e a ambientação do mapa foi aprimorada.",
           "blocks": [
             {
               "type": "richtext",
-              "html": "<p>Case 27: Noema possui agora uma casa a mais. Diferentemente das construções apresentadas anteriormente, esta foi construída ao redor do tronco de uma árvore.</p><p>Curiosamente, a árvore ocupa uma extensão consideravelmente maior que a própria construção. Sua copa rosa se sobressai entre as demais, modificando a aparência de toda a região em que está localizada.</p><p>Nas últimas etapas do desenvolvimento, também trabalhei em diversos aspectos da ambientação da ilha, desde a distribuição da vegetação até a iluminação e a composição das paisagens. Algumas regiões receberam novos elementos, enquanto outras tiveram sua aparência levemente reformulada.</p><p>Também foi implementado um sistema global de vento, que influencia simultaneamente o movimento das árvores, da grama e dos demais elementos da vegetação, proporcionando maior naturalidade e uniformidade ao comportamento do ambiente.</p>"
+              "html": "<p>Case 27: Noema ganhou uma casa e uma árvore. Diferentemente das construções apresentadas anteriormente, esta casa foi construída ao redor do tronco da nova árvore.</p><p>Curiosamente, a árvore ocupa uma extensão consideravelmente maior que a própria construção. Sua copa rosa se sobressai entre as demais, modificando a aparência de toda a região em que está localizada.</p><p>Nas últimas etapas do desenvolvimento, também trabalhei em diversos aspectos da ambientação da ilha, desde a distribuição da vegetação até a iluminação e a composição das paisagens. Algumas regiões receberam novos elementos, enquanto outras tiveram sua aparência levemente reformulada.</p><p>Também foi implementado um sistema global de vento, que influencia simultaneamente o movimento das árvores, da grama e dos demais elementos da vegetação, proporcionando maior naturalidade e uniformidade ao comportamento do ambiente.</p>"
             },
             {
               "type": "image",
               "mediaKey": "bfe91ec1-220c-492f-b6cf-1adc98d1ef4d",
               "src": "assets/devlogs/83169da0112f998351ca852d31b8918b.png",
-              "alt": ""
+              "alt": "Casa de madeira elevada em torno de um tronco, com uma passarela entre as árvores."
             }
           ]
         },
         "en": {
           "title": "#2 | The treehouse in the pink tree",
-          "summary": "The island has gained a new structure, an unusual tree, and several changes to its landscape.",
+          "summary": "The island now has a pink-canopied tree and a house built around its trunk. The vegetation has changed, and the map’s atmosphere has been refined.",
           "blocks": [
             {
               "type": "richtext",
-              "html": "<p>Case 27: Noema now has one more house. Unlike the buildings shown previously, this one was built around the trunk of a tree.</p><p>Curiously, the tree occupies considerably more space than the structure itself. Its pink canopy stands out among the surrounding trees, transforming the appearance of the entire area.</p><p>During the latest stages of development, I have also worked on several aspects of the island's environment, from vegetation placement to lighting and landscape composition. Some areas have gained new elements, while others have undergone subtle visual changes.</p><p>A global wind system has also been implemented, simultaneously influencing the movement of trees, grass, and other vegetation, creating more natural and consistent environmental motion.</p>"
+              "html": "<p>Case 27: Noema now has a new house and a new tree. Unlike the buildings shown previously, this house was built around the trunk of the new tree.</p><p>Curiously, the tree occupies considerably more space than the structure itself. Its pink canopy stands out among the surrounding trees, transforming the appearance of the entire area.</p><p>During the latest stages of development, I have also worked on several aspects of the island's environment, from vegetation placement to lighting and landscape composition. Some areas have gained new elements, while others have undergone subtle visual changes.</p><p>A global wind system has also been implemented, simultaneously influencing the movement of trees, grass, and other vegetation, creating more natural and consistent environmental motion.</p>"
             },
             {
               "type": "image",
               "mediaKey": "bfe91ec1-220c-492f-b6cf-1adc98d1ef4d",
               "src": "assets/devlogs/83169da0112f998351ca852d31b8918b.png",
-              "alt": ""
+              "alt": "A raised wooden house around a tree trunk, with a walkway among the trees."
             }
           ]
         }
