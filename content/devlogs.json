@@ -185,13 +185,13 @@
             {
               "type": "video",
               "mediaKey": "f23bc956-1f10-4933-8863-d2ae92105e67",
-              "src": "https://youtu.be/NhAglbzSkUU",
+              "src": "https://www.youtube.com/watch?v=NhAglbzSkUU",
               "alt": "Teaser de Case 27: Noema"
             },
             {
               "type": "video",
               "mediaKey": "208926f7-f491-45e0-8c73-9883b8ecf1d7",
-              "src": "https://youtu.be/YuRAj5BnHis",
+              "src": "https://www.youtube.com/watch?v=f_PexXwXw4o",
               "alt": "- Black Diamond: um novo teaser do jogo de realidade alternativa (ARG) que desenvolvo em paralelo."
             },
             {
@@ -211,13 +211,13 @@
             {
               "type": "video",
               "mediaKey": "f23bc956-1f10-4933-8863-d2ae92105e67",
-              "src": "https://youtu.be/NhAglbzSkUU",
+              "src": "https://www.youtube.com/watch?v=NhAglbzSkUU",
               "alt": "Case 27: Noema: a new teaser for the game."
             },
             {
               "type": "video",
               "mediaKey": "208926f7-f491-45e0-8c73-9883b8ecf1d7",
-              "src": "https://youtu.be/YuRAj5BnHis",
+              "src": "https://www.youtube.com/watch?v=f_PexXwXw4o",
               "alt": "Black Diamond: a new teaser for the alternate reality game (ARG) I’m developing alongside Noema."
             },
             {
@@ -228,8 +228,8 @@
         }
       },
       "createdAt": "2026-12-20T20:16:43.932Z",
-      "updatedAt": "2026-12-20T20:23:10.694Z",
-      "revision": "d3196801-3655-4783-bcde-05b338e70c7b"
+      "updatedAt": "2026-12-20T20:39:39.673Z",
+      "revision": "5aa29dfd-3310-4ccf-8515-79097ec35bc7"
     }
   ]
 }
