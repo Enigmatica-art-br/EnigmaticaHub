@@ -22,7 +22,7 @@ window.I18N = {
     'math.site': 'Acessar o site',
     'games.previous': 'Jogos anteriores', 'games.next': 'Mais jogos',
     'bd.status': 'ARG em desenvolvimento · 2027',
-    'bd.text': 'Inspirado nos clássicos Alternate Reality Games (ARGs) da internet, Black Diamond apresenta uma seleção de enigmas originais de complexidade excepcional, construídos a partir de ideias inventivas e de uma curva de dificuldade cada vez mais exigente.',
+    'bd.text': 'Inspirado nos clássicos Alternate Reality Games (ARGs) da internet, Black Diamond reúne enigmas originais de alta complexidade. À medida que são resolvidos, eles revelam uma história antiga em torno de um conceito da existência humana.',
     'bd.enter': 'Visitar o site',
     'about.title': 'Enigmática',
     'about.text': 'A Enigmática foi criada por Arthur Nascimento Nogueira para desenvolver e publicar experiências de mistério e enigmas.'
@@ -50,7 +50,7 @@ window.I18N = {
     'math.site': 'Visit the site',
     'games.previous': 'Previous games', 'games.next': 'More games',
     'bd.status': 'ARG in development · 2027',
-    'bd.text': 'Inspired by classic internet Alternate Reality Games (ARGs), Black Diamond features a selection of exceptionally complex, original puzzles built around inventive ideas and an increasingly demanding difficulty curve.',
+    'bd.text': 'Inspired by the classic alternate reality games (ARGs) of the internet, Black Diamond brings together a series of highly complex, original puzzles. As you solve them, an ancient story unfolds around a concept of human existence.',
     'bd.enter': 'Visit the site',
     'about.title': 'Enigmática',
     'about.text': 'Arthur Nascimento Nogueira created Enigmática to develop and publish experiences built around mystery and puzzles.'
