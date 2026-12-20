@@ -161,6 +161,75 @@
       "revision": "7d9c16dd-9fe1-4509-9399-7a84347cb4ba",
       "bannerLink": "",
       "hideBannerContent": false
+    },
+    {
+      "id": "devlog-mxw9u2n7-c12d19",
+      "type": "news",
+      "status": "published",
+      "publishedAt": "2026-12-20T20:27:00.000Z",
+      "showInBanner": true,
+      "hideBannerContent": false,
+      "isRelevant": false,
+      "banner": "assets/devlogs/b508a8b6748a55b43dd8dbef0c69878c.png",
+      "cover": "assets/devlogs/cb8c5852c57319c133711a8f7bf0cecd.png",
+      "bannerLink": "",
+      "translations": {
+        "pt": {
+          "title": "Título: #4 | Um ano de Case 27: Noema",
+          "summary": "Case 27: Noema completa um ano de desenvolvimento com uma atualização na página da Steam, dois novos teasers e a demo gratuita prevista para janeiro de 2027.",
+          "blocks": [
+            {
+              "type": "richtext",
+              "html": "Hoje, 20 de dezembro de 2026, faz um ano que comecei a desenvolver Case 27: Noema.<p>Para marcar a data, reescrevi a descrição na Steam para mostrar melhor como funciona a investigação, sem perder o tom filosófico que acompanha o jogo desde o começo. Também atualizei as capturas de tela e deixei um enigma no fim da descrição da página para quem quiser procurar.</p><p>Além da atualização na Steam, hoje saem dois teasers de projetos diferentes:</p><p><br></p>"
+            },
+            {
+              "type": "video",
+              "mediaKey": "f23bc956-1f10-4933-8863-d2ae92105e67",
+              "src": "https://youtu.be/NhAglbzSkUU",
+              "alt": "Teaser de Case 27: Noema"
+            },
+            {
+              "type": "video",
+              "mediaKey": "208926f7-f491-45e0-8c73-9883b8ecf1d7",
+              "src": "https://youtu.be/YuRAj5BnHis",
+              "alt": "- Black Diamond: um novo teaser do jogo de realidade alternativa (ARG) que desenvolvo em paralelo."
+            },
+            {
+              "type": "richtext",
+              "html": "<p>A demo gratuita de Case 27: Noema está prevista para janeiro de 2027. Vou anunciar a data exata em breve.</p><p>Para acompanhar as próximas novidades, adicione Case 27: Noema à sua lista de desejos na Steam.</p>"
+            }
+          ]
+        },
+        "en": {
+          "title": "Title: #4 | One Year of Case 27: Noema",
+          "summary": "Case 27: Noema marks one year in development with an updated Steam page, two new teasers, and a free demo planned for January 2027.",
+          "blocks": [
+            {
+              "type": "richtext",
+              "html": "<p>Today, December 20, 2026, marks one year since I started developing Case 27: Noema.</p><p>To mark the occasion, I rewrote the Steam description to give you a clearer idea of how the investigation works while keeping the philosophical tone that’s been part of the game from the start. I’ve also updated the screenshots and left a puzzle at the end of the store description for anyone who wants to look for it.</p><p>Alongside the Steam page update, I’m releasing two teasers for two different projects today:</p>"
+            },
+            {
+              "type": "video",
+              "mediaKey": "f23bc956-1f10-4933-8863-d2ae92105e67",
+              "src": "https://youtu.be/NhAglbzSkUU",
+              "alt": "Case 27: Noema: a new teaser for the game."
+            },
+            {
+              "type": "video",
+              "mediaKey": "208926f7-f491-45e0-8c73-9883b8ecf1d7",
+              "src": "https://youtu.be/YuRAj5BnHis",
+              "alt": "Black Diamond: a new teaser for the alternate reality game (ARG) I’m developing alongside Noema."
+            },
+            {
+              "type": "richtext",
+              "html": "<p>The free Case 27: Noema demo is planned for January 2027. I’ll announce the exact date soon.</p><p>To keep up with what’s next, add Case 27: Noema to your Steam wishlist.</p>"
+            }
+          ]
+        }
+      },
+      "createdAt": "2026-12-20T20:16:43.932Z",
+      "updatedAt": "2026-12-20T20:16:43.932Z",
+      "revision": "1d07a873-9d75-4687-8776-f5bd8fb7f7af"
     }
   ]
 }
