@@ -169,7 +169,7 @@
       "publishedAt": "2026-12-20T20:27:00.000Z",
       "showInBanner": true,
       "hideBannerContent": false,
-      "isRelevant": false,
+      "isRelevant": true,
       "banner": "assets/devlogs/b508a8b6748a55b43dd8dbef0c69878c.png",
       "cover": "assets/devlogs/cb8c5852c57319c133711a8f7bf0cecd.png",
       "bannerLink": "",
@@ -228,8 +228,8 @@
         }
       },
       "createdAt": "2026-12-20T20:16:43.932Z",
-      "updatedAt": "2026-12-20T20:16:43.932Z",
-      "revision": "1d07a873-9d75-4687-8776-f5bd8fb7f7af"
+      "updatedAt": "2026-12-20T20:21:38.192Z",
+      "revision": "02055de3-9d09-4be5-8701-36010c771b3e"
     }
   ]
 }
