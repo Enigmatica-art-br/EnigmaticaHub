@@ -196,7 +196,7 @@
             },
             {
               "type": "richtext",
-              "html": "<p>A demo gratuita de Case 27: Noema está prevista para janeiro de 2027. Vou anunciar a data exata em breve.</p><p>Para acompanhar as próximas novidades, adicione Case 27: Noema à sua lista de desejos na Steam.</p>"
+              "html": "<p>A demo gratuita de Case 27: Noema está prevista para janeiro de 2027. Vou anunciar a data exata em breve.</p><p>Para acompanhar as próximas novidades, adicione Case 27: Noema à sua lista de desejos na Steam.<br><br><a href=\"https://store.steampowered.com/app/5361160/Case_27_Noema/\" target=\"_blank\" rel=\"noopener noreferrer\">https://store.steampowered.com/app/5361160/Case_27_Noema/</a></p>"
             }
           ]
         },
@@ -222,14 +222,14 @@
             },
             {
               "type": "richtext",
-              "html": "<p>The free Case 27: Noema demo is planned for January 2027. I’ll announce the exact date soon.</p><p>To keep up with what’s next, add Case 27: Noema to your Steam wishlist.</p>"
+              "html": "<p>The free Case 27: Noema demo is planned for January 2027. I’ll announce the exact date soon.</p><p>To keep up with what’s next, add Case 27: Noema to your Steam wishlist.<br><br><a href=\"https://store.steampowered.com/app/5361160/Case_27_Noema/\" target=\"_blank\" rel=\"noopener noreferrer\">https://store.steampowered.com/app/5361160/Case_27_Noema/</a></p>"
             }
           ]
         }
       },
       "createdAt": "2026-12-20T20:16:43.932Z",
-      "updatedAt": "2026-12-20T20:21:38.192Z",
-      "revision": "02055de3-9d09-4be5-8701-36010c771b3e"
+      "updatedAt": "2026-12-20T20:22:15.300Z",
+      "revision": "abf4b397-fa36-4b07-a388-094354788740"
     }
   ]
 }
