@@ -16,7 +16,7 @@ let seed = 90721;
 const rnd = () => { seed = (seed + 0x6D2B79F5) | 0; let t = Math.imul(seed ^ (seed >>> 15), 1 | seed); t = (t + Math.imul(t ^ (t >>> 7), 61 | t)) ^ t; return ((t ^ (t >>> 14)) >>> 0) / 4294967296; };
 
 /* ---------- estrelas ---------- */
-const stars = D.s.map(([x, y, r], i) => ({ x, y, r, i, fake: i >= D.d, loose: i >= D.d && i < D.d + 2, con: -1, ph: rnd() * 6.28, warm: rnd() }));
+const stars = D.s.map(([x, y, r], i) => ({ x, y, r, i, fake: i >= D.d, loose: i >= D.d && i < D.d + 2, con: -1, ph: rnd() * 6.28 }));
 D.c.forEach((c, ci) => { for (let k = 0; k < c.s[1]; k++) stars[c.s[0] + k].con = ci; });
 const key = (a, b) => a < b ? a + '-' + b : b + '-' + a;
 const cons = D.c.map(c => {
@@ -338,7 +338,7 @@ const glow = (r, gg, b) => {
   for (const [p, a] of [[0, .95], [.10, .55], [.24, .20], [.5, .06], [1, 0]]) q.addColorStop(p, `rgba(${r},${gg},${b},${a})`);
   x.fillStyle = q; x.fillRect(0, 0, 128, 128); return c;
 };
-const GLOW = { cold: glow(150, 190, 255), warm: glow(255, 214, 165), gold: glow(255, 196, 92) };
+const GLOW = { cold: glow(150, 190, 255), gold: glow(255, 196, 92) };
 const coreOf = s => Math.max(.85, s.r * .60 * Math.pow(cam.s, .55));
 const FACE = '"IM Fell Double Pica","Palatino Linotype",serif';
 
@@ -385,21 +385,21 @@ function drawEdge(e, now) {
 function drawStar(s, now) {
   const x = toX(s.x), y = toY(s.y);
   if (x < -60 || y < -60 || x > W + 60 || y > H + 60) return;
-  const c = s.con >= 0 ? cons[s.con] : null, won = c && c.solved, bg = s.fake && !s.loose, r = coreOf(s) * (bg ? .6 : 1);
+  const c = s.con >= 0 ? cons[s.con] : null, won = c && c.solved, bg = s.fake && !s.loose, r = coreOf(s) * (bg ? 1.3 : 1);
   const f = won ? Math.max(0, 1 - (now - c.solved) / 2600) : 0;
   const tw = calm ? 1 : 1 + .13 * Math.sin(now / 640 + s.ph) * Math.sin(now / 1130 + s.ph * 2);
-  const q = r * (bg ? 4 : 9.5) * tw * (1 + f * 1.2);
+  const q = r * (bg ? 7 : 9.5) * tw * (1 + f * 1.2);
   g.globalCompositeOperation = 'lighter';
-  g.globalAlpha = bg ? .3 : s.loose ? .7 : 1;
-  g.drawImage(bg ? GLOW.cold : s.loose ? GLOW.warm : GLOW.gold, x - q, y - q, q * 2, q * 2);
+  g.globalAlpha = bg ? .9 : 1;
+  g.drawImage(won ? GLOW.gold : GLOW.cold, x - q, y - q, q * 2, q * 2);
   if (s.r > 3 && !s.fake && lens > .02) {
     const L = r * (s.r > 5 ? 6.2 : 4) * tw, sp = g.createLinearGradient(x - L, 0, x + L, 0), sv = g.createLinearGradient(0, y - L, 0, y + L);
-    for (const z of [sp, sv]) { z.addColorStop(0, 'rgba(255,214,140,0)'); z.addColorStop(.5, `rgba(255,232,186,${.62 * lens})`); z.addColorStop(1, 'rgba(255,214,140,0)'); }
+    for (const z of [sp, sv]) { z.addColorStop(0, won ? 'rgba(255,214,140,0)' : 'rgba(190,215,255,0)'); z.addColorStop(.5, `rgba(${won ? '255,232,186' : '225,235,255'},${.62 * lens})`); z.addColorStop(1, won ? 'rgba(255,214,140,0)' : 'rgba(190,215,255,0)'); }
     g.fillStyle = sp; g.fillRect(x - L, y - .5, L * 2, 1); g.fillStyle = sv; g.fillRect(x - .5, y - L, 1, L * 2);
   }
   g.globalCompositeOperation = 'source-over';
-  g.globalAlpha = bg ? .45 : 1;
-  g.fillStyle = bg ? '#dfe8ff' : s.loose ? '#fff0b8' : won ? '#fff3d6' : '#ffd67e';
+  g.globalAlpha = bg ? .95 : 1;
+  g.fillStyle = won ? '#ffe2a0' : '#f6f9ff';
   g.beginPath(); g.arc(x, y, r, 0, 6.2832); g.fill(); g.globalAlpha = 1;
 }
 function ring(i, now, strong) {
