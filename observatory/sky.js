@@ -16,7 +16,7 @@ let seed = 90721;
 const rnd = () => { seed = (seed + 0x6D2B79F5) | 0; let t = Math.imul(seed ^ (seed >>> 15), 1 | seed); t = (t + Math.imul(t ^ (t >>> 7), 61 | t)) ^ t; return ((t ^ (t >>> 14)) >>> 0) / 4294967296; };
 
 /* ---------- estrelas ---------- */
-const stars = D.s.map(([x, y, r], i) => ({ x, y, r, i, fake: i >= D.d, con: -1, ph: rnd() * 6.28, warm: rnd() }));
+const stars = D.s.map(([x, y, r], i) => ({ x, y, r, i, fake: i >= D.d, loose: i >= D.d && i < D.d + 2, con: -1, ph: rnd() * 6.28, warm: rnd() }));
 D.c.forEach((c, ci) => { for (let k = 0; k < c.s[1]; k++) stars[c.s[0] + k].con = ci; });
 const key = (a, b) => a < b ? a + '-' + b : b + '-' + a;
 const cons = D.c.map(c => {
@@ -30,7 +30,7 @@ const via = new Map(D.c.flatMap(c => c.v.map(v => [key(v[0], v[1]), v[2]])));
 
 /* ---------- linhas e progresso ---------- */
 const edges = new Map();
-const SAVE = 'sky-lines-1';
+const SAVE = 'sky-lines-2';
 const save = () => { try { localStorage.setItem(SAVE, JSON.stringify([...edges.keys()])); } catch (e) {} };
 function judge(ci, now, quiet) {
   const c = cons[ci];
@@ -64,7 +64,7 @@ const locked = i => stars[i].con >= 0 && cons[stars[i].con].solved;
 try {
   for (const k of JSON.parse(localStorage.getItem(SAVE) || '[]')) {
     const [a, b] = String(k).split('-').map(Number);
-    if (stars[a] && stars[b] && a !== b) addEdge(a, b, -1e5, true);
+    if (a !== b && stars[a] && stars[b] && !stars[a].fake && !stars[b].fake) addEdge(a, b, -1e5, true);
   }
   cons.forEach((c, i) => judge(i, 0, true));
 } catch (e) {}
@@ -107,8 +107,8 @@ let armed = -1, drag = null, pinch = 0, squeeze = 0, hover = -1, hoverEdge = nul
 function starAt(px, py, touch, from = -1) {
   let best = -1, bd = 1e9;
   for (const s of stars) {
-    if (s.i === from || locked(s.i)) continue;
-    const d = Math.hypot(toX(s.x) - px, toY(s.y) - py) + (s.fake ? 5 : 0);
+    if (s.fake || s.i === from || locked(s.i)) continue;
+    const d = Math.hypot(toX(s.x) - px, toY(s.y) - py);
     if (d < (touch ? 28 : 19) && d < bd) { bd = d; best = s.i; }
   }
   return best;
@@ -212,6 +212,10 @@ addEventListener('keydown', e => {
 });
 addEventListener('keyup', e => keys.delete(e.code));
 addEventListener('blur', () => keys.clear());
+$('reset').addEventListener('click', () => {
+  edges.clear(); cons.forEach(c => { c.solved = 0; }); endShow(); armed = -1; drag = null; hover = -1; hoverEdge = null;
+  elName.classList.remove('on'); save();
+});
 addEventListener('resize', resize);
 
 /* ---------- espaco profundo (WebGL) ---------- */
@@ -381,21 +385,21 @@ function drawEdge(e, now) {
 function drawStar(s, now) {
   const x = toX(s.x), y = toY(s.y);
   if (x < -60 || y < -60 || x > W + 60 || y > H + 60) return;
-  const c = s.con >= 0 ? cons[s.con] : null, won = c && c.solved, r = coreOf(s);
+  const c = s.con >= 0 ? cons[s.con] : null, won = c && c.solved, bg = s.fake && !s.loose, r = coreOf(s) * (bg ? .6 : 1);
   const f = won ? Math.max(0, 1 - (now - c.solved) / 2600) : 0;
   const tw = calm ? 1 : 1 + .13 * Math.sin(now / 640 + s.ph) * Math.sin(now / 1130 + s.ph * 2);
-  const q = r * (s.fake ? 7 : 9.5) * tw * (1 + f * 1.2);
+  const q = r * (bg ? 4 : 9.5) * tw * (1 + f * 1.2);
   g.globalCompositeOperation = 'lighter';
-  g.globalAlpha = s.fake ? .55 : 1;
-  g.drawImage(won ? GLOW.gold : s.warm < .24 ? GLOW.warm : GLOW.cold, x - q, y - q, q * 2, q * 2);
-  if (s.r > 3 && lens > .02) {
+  g.globalAlpha = bg ? .3 : s.loose ? .7 : 1;
+  g.drawImage(bg ? GLOW.cold : s.loose ? GLOW.warm : GLOW.gold, x - q, y - q, q * 2, q * 2);
+  if (s.r > 3 && !s.fake && lens > .02) {
     const L = r * (s.r > 5 ? 6.2 : 4) * tw, sp = g.createLinearGradient(x - L, 0, x + L, 0), sv = g.createLinearGradient(0, y - L, 0, y + L);
-    for (const z of [sp, sv]) { z.addColorStop(0, 'rgba(190,215,255,0)'); z.addColorStop(.5, `rgba(215,230,255,${.62 * lens})`); z.addColorStop(1, 'rgba(190,215,255,0)'); }
+    for (const z of [sp, sv]) { z.addColorStop(0, 'rgba(255,214,140,0)'); z.addColorStop(.5, `rgba(255,232,186,${.62 * lens})`); z.addColorStop(1, 'rgba(255,214,140,0)'); }
     g.fillStyle = sp; g.fillRect(x - L, y - .5, L * 2, 1); g.fillStyle = sv; g.fillRect(x - .5, y - L, 1, L * 2);
   }
   g.globalCompositeOperation = 'source-over';
-  g.globalAlpha = s.fake ? .72 : 1;
-  g.fillStyle = won ? '#fff3d6' : s.warm < .24 ? '#fff4e6' : '#f4f8ff';
+  g.globalAlpha = bg ? .45 : 1;
+  g.fillStyle = bg ? '#dfe8ff' : s.loose ? '#fff0b8' : won ? '#fff3d6' : '#ffd67e';
   g.beginPath(); g.arc(x, y, r, 0, 6.2832); g.fill(); g.globalAlpha = 1;
 }
 function ring(i, now, strong) {
