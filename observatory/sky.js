@@ -30,7 +30,7 @@ const via = new Map(D.c.flatMap(c => c.v.map(v => [key(v[0], v[1]), v[2]])));
 
 /* ---------- linhas e progresso ---------- */
 const edges = new Map();
-const SAVE = 'sky-lines-2';
+const SAVE = 'sky-lines-3';
 const save = () => { try { localStorage.setItem(SAVE, JSON.stringify([...edges.keys()])); } catch (e) {} };
 function judge(ci, now, quiet) {
   const c = cons[ci];
@@ -79,7 +79,7 @@ function resize() {
   cv.width = W * dpr; cv.height = H * dpr;
   R = Math.min(W * .478, H * .455);
   far = Math.min(W, H) / (2 * RIM + 22);
-  if (W < H) far = Math.min(W / (2 * 392), H / (2 * RIM + 22));
+  if (W < H) far = Math.min(W / (2 * 432), H / (2 * RIM + 22));
   if (!lens) cam.s = aimS();
   sizeDeep();
 }
@@ -385,7 +385,7 @@ function drawEdge(e, now) {
 function drawStar(s, now) {
   const x = toX(s.x), y = toY(s.y);
   if (x < -60 || y < -60 || x > W + 60 || y > H + 60) return;
-  const c = s.con >= 0 ? cons[s.con] : null, won = c && c.solved, bg = s.fake && !s.loose, r = coreOf(s) * (bg ? 1.3 : 1);
+  const c = s.con >= 0 ? cons[s.con] : null, won = c && c.solved, bg = s.fake && !s.loose, r = coreOf(s) * (bg ? 1.15 : 1);
   const f = won ? Math.max(0, 1 - (now - c.solved) / 2600) : 0;
   const tw = calm ? 1 : 1 + .13 * Math.sin(now / 640 + s.ph) * Math.sin(now / 1130 + s.ph * 2);
   const q = r * (bg ? 7 : 9.5) * tw * (1 + f * 1.2);
