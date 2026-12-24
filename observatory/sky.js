@@ -23,7 +23,7 @@ const cons = D.c.map(c => {
   const list = stars.slice(c.s[0], c.s[0] + c.s[1]);
   const xs = list.map(s => s.x), ys = list.map(s => s.y);
   const x = (Math.min(...xs) + Math.max(...xs)) / 2, y = (Math.min(...ys) + Math.max(...ys)) / 2;
-  return { name: c.n, label: c.l, x, y, rad: Math.max(...list.map(s => Math.hypot(s.x - x, s.y - y))),
+  return { name: c.n, after: c.q, hold: c.q ? 7600 : 5200, label: c.l, x, y, rad: Math.max(...list.map(s => Math.hypot(s.x - x, s.y - y))),
     req: c.r.map(gp => gp.map(p => key(p[0], p[1]))), ok: new Set(c.r.flat().map(p => key(p[0], p[1]))), solved: 0 };
 });
 const via = new Map(D.c.flatMap(c => c.v.map(v => [key(v[0], v[1]), v[2]])));
@@ -94,8 +94,14 @@ function leave() { near = false; elName.classList.remove('on'); show = null; aim
 function reveal(c, now) {
   armed = -1; drag = null; vx = vy = 0;
   aim.x = c.x; aim.y = c.y; aim.view = Math.max(62, c.rad * 1.18 + 8);
-  show = { c, until: now + 5200 };
+  show = { c, until: now + c.hold };
   elName.textContent = c.name.join(' ');
+  elName.style.animationName = c.after && !calm ? 'saylong' : ''; elName.style.animationDuration = c.after ? '7.8s' : '';
+  if (c.after) {
+    const w = document.createElement('span'); w.className = 'after';
+    [...c.after].forEach((ch, i) => { const q = document.createElement('i'); q.textContent = ch; q.style.animationDelay = 2.9 + i * .45 + 's'; w.append(q); });
+    elName.append(w);
+  }
   elName.style.top = (H / 2 + R * .56) + 'px';
   elName.classList.remove('on'); void elName.offsetWidth; elName.classList.add('on');
 }
@@ -413,10 +419,10 @@ function drawLabels(now) {
   if ('letterSpacing' in g) g.letterSpacing = size * .09 + 'px';
   for (const c of cons) {
     if (!c.solved) continue;
-    const a = show && show.c === c ? 0 : clamp((now - c.solved - 5000) / 900, 0, 1);
+    const a = show && show.c === c ? 0 : clamp((now - c.solved - c.hold + 200) / 900, 0, 1);
     if (!a) continue;
     g.globalAlpha = a; g.shadowColor = '#04060d'; g.shadowBlur = 8; g.fillStyle = '#ecc877';
-    c.name.forEach((l, i) => g.fillText(l, toX(c.label[0]), toY(c.label[1]) + (i - (c.name.length - 1) / 2) * size * 1.12));
+    c.name.forEach((l, i) => g.fillText(i === c.name.length - 1 ? l + c.after : l, toX(c.label[0]), toY(c.label[1]) + (i - (c.name.length - 1) / 2) * size * 1.12));
     g.shadowBlur = 0; g.globalAlpha = 1;
   }
   if ('letterSpacing' in g) g.letterSpacing = '0px';
