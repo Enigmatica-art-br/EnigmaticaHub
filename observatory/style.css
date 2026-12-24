@@ -9,11 +9,6 @@ canvas{position:fixed;inset:0;width:100%;height:100%;display:block}
 #reset{position:fixed;right:max(26px,env(safe-area-inset-right));bottom:max(22px,env(safe-area-inset-bottom));font:20px var(--face);color:var(--pale);background:none;border:0;border-bottom:1px solid #cfd9ee55;padding:10px 2px 4px;cursor:pointer;text-shadow:0 0 10px var(--ink),0 0 4px var(--ink);transition:color .25s,border-color .25s}
 #reset:hover{color:var(--gold);border-color:var(--gold)}
 #reset:focus-visible{outline:1px solid var(--gold);outline-offset:6px}
-@keyframes saylong{0%{opacity:0;letter-spacing:.34em;text-indent:.34em;filter:blur(9px)}17%,86%{opacity:1;filter:none}28%,100%{letter-spacing:.12em;text-indent:.12em}100%{opacity:0;filter:blur(3px)}}
-.after{display:inline-block;white-space:nowrap;vertical-align:bottom;text-indent:0;max-width:0;animation:open 1.1s cubic-bezier(.4,0,.2,1) 2.4s forwards}
-.after i{font-style:normal;opacity:0;animation:ask .7s ease-out both}
-@keyframes open{to{max-width:2.4em}}
-@keyframes ask{from{opacity:0;filter:blur(6px)}to{opacity:1;filter:none}}
 #veil{position:fixed;inset:0;background:var(--ink);pointer-events:none;transition:opacity 2.2s ease-out}
 .ready #veil{opacity:0}
 @media (prefers-reduced-motion:reduce){
